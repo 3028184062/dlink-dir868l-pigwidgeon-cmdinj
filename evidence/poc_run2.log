@@ -1,0 +1,8 @@
+[+] HNAP1 login ok (session secrets not displayed)
+[*] hedwig delivery accepted
+[*] SETCFG: HTTP 200, Result=OK
+[*] ACTIVATE: HTTP 200, Result=OK
+[*] waiting for the scheduled script to run as root ...
+    serial | PWNED_BY_HEDWIG_PIGWIDGEON
+[VULNERABLE] stored service value broke out of the activation script and executed as root (see serial line above)
+exit code: 0
